@@ -2,6 +2,7 @@ from .beit import *
 from .byoanet import *
 from .byobnet import *
 from .cait import *
+from.cnn_transformer import *
 from .coat import *
 from .convit import *
 from .convmixer import *

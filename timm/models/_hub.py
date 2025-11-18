@@ -163,7 +163,7 @@ def _parse_model_cfg(
     if "pretrained_cfg" not in cfg:
         pretrained_cfg = cfg
         cfg = {
-            "architecture": pretrained_cfg.pop("architecture"),
+            "architecture": pretrained_cfg.pop("architectures")[0],
             "num_features": pretrained_cfg.pop("num_features", None),
             "pretrained_cfg": pretrained_cfg,
         }
